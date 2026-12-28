@@ -64,8 +64,7 @@
 ### GitHub Stats & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jaisree-Hub&show_icons=true&theme=tokyonight&hide_border=true" alt="Jaisree-Hub GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaisree-Hub&layout=compact&theme=tokyonight&hide_border=true" alt="Jaisree-Hub Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=Jaisree-Hub&theme=tokyonight&hide_border=true" alt="Jaisree-Hub GitHub Streak" />
 </p>
 
 <p align="center">
